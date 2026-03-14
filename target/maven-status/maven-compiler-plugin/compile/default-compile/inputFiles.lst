@@ -1,0 +1,14 @@
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/LogisticsIncidentEventSystemApplication.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/application/service/IncidentService.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/controller/IncidentController.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/domain/model/IncidentStatus.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/domain/model/IncidentType.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/domain/model/Severity.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/kafka/IncidentProducer.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/kafka/IncidentReportedEvent.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/kafka/KafkaProducerConfig.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/kafka/KafkaTopicConfig.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/persistence/IncidentEntity.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/persistence/IncidentJpaRepository.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/rest/CreateIncidentRequest.java
+/Users/moliva/workspace/personal/logistics-incident-event-system/src/main/java/com/logistics/incident/infrastructure/rest/CreateIncidentResponse.java
